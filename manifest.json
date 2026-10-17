@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "MiMo 用量按 API Key 分色",
+  "version": "2.0.2",
+  "description": "在小米 MiMo 开放平台「账单明细」页，按 API Key 分颜色显示随时间的用量（类似 DeepSeek Usage 页效果）",
+  "host_permissions": ["https://platform.xiaomimimo.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://platform.xiaomimimo.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
