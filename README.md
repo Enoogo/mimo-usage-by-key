@@ -51,3 +51,11 @@ mimo-usage-by-key/
 ## 免责说明
 
 本插件只在本地浏览器中修改页面渲染，不上传任何数据；所有用量数据均来自你登录后官方接口的正常响应。与小米官方无关。
+
+## ⭐ Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enoogo/mimo-usage-by-key/reposcope/assets/reposcope/star-history-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enoogo/mimo-usage-by-key/reposcope/assets/reposcope/star-history.svg" />
+  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Enoogo/mimo-usage-by-key/reposcope/assets/reposcope/star-history.svg" />
+</picture>
