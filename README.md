@@ -55,7 +55,7 @@ mimo-usage-by-key/
 ## ⭐ Star History
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enoogo/mimo-usage-by-key/reposcope/assets/reposcope/star-history-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enoogo/mimo-usage-by-key/reposcope/assets/reposcope/star-history.svg" />
-  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Enoogo/mimo-usage-by-key/reposcope/assets/reposcope/star-history.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enoogo/star-history/data/data/mimo-usage-by-key/star-history-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enoogo/star-history/data/data/mimo-usage-by-key/star-history.svg" />
+  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/mimo-usage-by-key/star-history.svg" />
 </picture>
